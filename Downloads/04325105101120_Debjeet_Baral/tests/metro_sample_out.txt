@@ -1,0 +1,8 @@
+Seed S = 1120
+Log 1: already sorted
+Log 2: reversed
+Merged 7 records -> merged_log.txt
+Suspicious cards (1): 7
+Query 1: station 1 [0, 500] -> 3
+Query 2: station 2 [100, 300] -> 2
+Query 3: station 1 [500, 100] -> 0

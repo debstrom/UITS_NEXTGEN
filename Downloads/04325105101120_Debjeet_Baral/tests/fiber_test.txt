@@ -1,0 +1,15 @@
+Seed S = 1120
+TEST|Worked example: constrained MST cost|19|19|PASS
+TEST|Worked example: Prim agrees|19|19|PASS
+TEST|Worked example: second-best cost|20|20|PASS
+TEST|One centre, no links|0|0|PASS
+TEST|Only forbidden link joins two parts|2|2|PASS
+TEST|Forest has no second-best tree|none|none|PASS
+TEST|Mandatory links forming a cycle are all kept|27|27|PASS
+TEST|Bridge has no replacement|-1|-1|PASS
+TEST|Budget counter-example: leaf rule defers|3|3|PASS
+TEST|Budget counter-example: branch rule defers|2|2|PASS
+TEST|Random: Kruskal cost equals Prim cost|500/500|500/500|PASS
+TEST|Random: MST and second-best vs brute force|500/500|500/500|PASS
+TEST|Random: link replacement vs re-running Kruskal|500/500|500/500|PASS
+BUDGET|300|265|201|279|2

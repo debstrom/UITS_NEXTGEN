@@ -1,0 +1,15 @@
+Seed S = 1120
+TEST|No logs (k = 0)|0 records|0 records|PASS
+TEST|Equal timestamps keep log order|7,5,7,9|7,5,7,9|PASS
+TEST|Gap exactly 60 s is flagged|1|1|PASS
+TEST|Gap 61 s is not flagged|none|none|PASS
+TEST|Same station split by another station|4|4|PASS
+TEST|Query bounds are inclusive|2|2|PASS
+TEST|Query with t1 > t2|0|0|PASS
+TEST|Unknown station|0|0|PASS
+TEST|Reverse-sorted log is reversed|reversed|reversed|PASS
+TEST|Single record|already sorted|already sorted|PASS
+TEST|Random: D&C and heap merge vs std::stable_sort|200/200|200/200|PASS
+TEST|Random: duplicate detection vs O(n^2) brute force|200/200|200/200|PASS
+TEST|Random: binary search vs linear scan|200/200|200/200|PASS
+TEST|Random: all four sorts give sorted keys|200/200|200/200|PASS
